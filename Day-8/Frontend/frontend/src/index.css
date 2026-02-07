@@ -1,0 +1,38 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body,#root{
+  height: 100%;
+  width: 100%;
+}
+
+html{
+  background-color: rgb(29, 29, 29);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.notes{
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.note{
+  color: white;
+  background: #383838;
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 0.5rem;
+}
+
+.note h1{
+  font-size: 20px;
+  padding-bottom: 3px;
+}
+
+.note p{
+  font-size: 20px;
+}
